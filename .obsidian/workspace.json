@@ -1,0 +1,265 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4509724f8bf84da7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "howto/guida.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "guida"
+            }
+          },
+          {
+            "id": "62183a6aa4ddbc48",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/prestito/paginadiprova.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "paginadiprova"
+            }
+          },
+          {
+            "id": "acf55f90b1c556bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/risorse/qloud.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "qloud"
+            }
+          },
+          {
+            "id": "5f816bcb290fe3e4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Senza nome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Senza nome"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "20fdfe10d3df8425",
+    "type": "split",
+    "children": [
+      {
+        "id": "8765286f4349f612",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7f0afcc9edf404d4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Esplora risorse"
+            }
+          },
+          {
+            "id": "1d600ede8052eb91",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Ricerca"
+            }
+          },
+          {
+            "id": "88e4029c690521e6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Segnalibri"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5124864777e00d32",
+    "type": "split",
+    "children": [
+      {
+        "id": "bc97eea232c40740",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f3d1828dd17bab7f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "content/risorse/qloud.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Riferimenti a qloud"
+            }
+          },
+          {
+            "id": "be2c2789c5e52dbb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "content/risorse/qloud.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Collegamenti in uscita da qloud"
+            }
+          },
+          {
+            "id": "64cc833f8642060a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etichette"
+            }
+          },
+          {
+            "id": "b57d87efdc806bbc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tutte le proprietà"
+            }
+          },
+          {
+            "id": "1921a474cbe4b043",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "content/risorse/qloud.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Struttura di qloud"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Apri selezione rapida": false,
+      "graph:Apri vista grafo": false,
+      "canvas:Crea nuova lavagna": false,
+      "daily-notes:Apri nota del giorno": false,
+      "templates:Inserisci modello": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false,
+      "homepage:Open homepage": false
+    }
+  },
+  "active": "5f816bcb290fe3e4",
+  "lastOpenFiles": [
+    "Senza nome.md",
+    "content/risorse/qloud.md",
+    "TXT.txt",
+    "public/immagini/screenshot_qloud.png",
+    "static/immagini/screenshot_qloud.png",
+    "content/prestito/paginadiprova.md",
+    "public/immagini/pasqua_2026.jpeg",
+    "public/immagini",
+    "static/immagini/pasqua_2026.jpeg",
+    "static/immagini",
+    "public/prestito/pasqua_2026.jpeg",
+    "public/js/main.js",
+    "public/css/style.css",
+    "public/prestito",
+    "public/js",
+    "public/css",
+    "public",
+    "static/immagini/_pasqua_2026.jpeg",
+    "content/prestito/pasqua_2026.jpeg",
+    "content/immagini/pasqua_2026.jpeg",
+    "content/pasqua_2026.jpeg",
+    "content/immagini",
+    "content/prestito/immagini/pasqua_2026.jpeg",
+    "howto/guida.md",
+    "content/risorse/paginadiprova.md",
+    "content/prestito/qloud.md",
+    "content/prestito/_index.md",
+    "content/risorse (Copia)/qloud.md",
+    "content/risorse (Copia)/paginadiprova.md",
+    "content/risorse (Copia)/_index.md",
+    "content/risorse/_index.md",
+    "content/_index.md"
+  ]
+}

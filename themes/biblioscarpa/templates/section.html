@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block breadcrumb %}
+  {% if section.extra.breadcrumb %}
+  <nav class="breadcrumb" aria-label="Percorso di navigazione">
+    <ol class="breadcrumb__list">
+      {% for crumb in section.extra.breadcrumb %}
+      <li class="breadcrumb__item">
+        {% if crumb.url %}
+          <a href="{{ crumb.url }}">{{ crumb.name }}</a>
+        {% else %}
+          <span aria-current="page">{{ crumb.name }}</span>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </nav>
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+  <h1 class="page-title">{{ section.title }}</h1>
+  {% if section.content %}
+    {{ section.content | safe }}
+  {% endif %}
+  {% if section.pages %}
+  <ul class="page-list">
+    {% for page in section.pages %}
+    <li><a href="{{ page.permalink }}">{{ page.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+{% endblock %}
+

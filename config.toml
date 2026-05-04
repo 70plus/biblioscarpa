@@ -1,0 +1,21 @@
+base_url = "https://petropas.gitlab.io/biblioteca"
+title = "Biblioteca Scuola Primaria A. Scarpa Milano"
+description = "Guida per i bibliotecari"
+default_language = "it"
+theme = "biblioscarpa"
+compile_sass = false
+generate_feeds = false
+
+[extra]
+subtitle = "Guida per i bibliotecari"
+nav_links = [
+  { name = "Home", url = "/" },
+  { name = "Risorse e strumenti", url = "", children = [
+    { name = "La base dati (Qloud)", url = "/risorse/qloud/" },
+    { name = "Catalogo online",      url = "/risorse/catalogo/" },
+    { name = "Moduli e stampe",      url = "/risorse/moduli/" },
+  ]},
+  { name = "Guida al prestito", url = "",  children = [
+    { name = "Pagina di prova", url = "/prestito/paginadiprova/" },
+  ]},
+]
